@@ -1,0 +1,15 @@
+# Virtuelno okruženje
+.venv/
+
+# Python privremeni fajlovi
+__pycache__/
+*.py[codz]
+*$py.class
+
+# Podešavanja editora
+.vscode/
+
+# Generisani podaci i izlazni fajlovi
+data/
+outputs/*
+!outputs/*.png
